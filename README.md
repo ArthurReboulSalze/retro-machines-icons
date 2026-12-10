@@ -1,4 +1,4 @@
-# Retro Machine Icons
+# Retro Machines Icons
 
 Free icons of retro gaming machines — home consoles, handhelds, home computers and
 arcade boards — drawn on a transparent background, ready to drop into any application,
@@ -45,9 +45,9 @@ a machine name to an icon:
 
 Paths are relative to the repository root. To fetch icons programmatically, resolve
 them against
-`https://raw.githubusercontent.com/ArthurReboulSalze/retro-machine-icons/main/`.
+`https://raw.githubusercontent.com/ArthurReboulSalze/retro-machines-icons/main/`.
 
 ## License
 
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) — the icons are released
-to the public domain: use, modify and redistribute them freely, no attribution required.
+[MIT](LICENSE) — the icons are free to use, modify and redistribute; just keep the
+copyright notice.
