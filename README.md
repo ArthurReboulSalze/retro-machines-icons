@@ -4,6 +4,12 @@ Free icons of retro gaming machines — home consoles, handhelds, home computers
 arcade boards — drawn on a transparent background, ready to drop into any application,
 launcher or emulator front-end.
 
+This icon set was created for [RetroRecomp](https://github.com/ArthurReboulSalze/RetroRecomp),
+the static recompiler that turns your own game dumps into standalone native executables.
+The icons were cut out and converted with
+[POV'Icon](https://github.com/ArthurReboulSalze/pov-icon), a lightweight batch icon
+converter (PNG → ICO / ICNS / Linux sets) with AI-assisted background removal.
+
 ![All 38 icons](icons-preview.png)
 
 ## Contents
