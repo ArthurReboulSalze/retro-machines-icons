@@ -15,6 +15,7 @@ gives the icon paths, relative to the repository root:
 To reference an icon from code without cloning, resolve the path against
 `https://raw.githubusercontent.com/ArthurReboulSalze/retro-machines-icons/main/`.
 
-Created for [RetroRecomp](https://github.com/ArthurReboulSalze/RetroRecomp); processed
-with [POV'Icon](https://github.com/ArthurReboulSalze/pov-icon). If you redistribute the
-icons in a generated project, keep the MIT notice (see `LICENSE`).
+Created for [RetroRecomp](https://github.com/ArthurReboulSalze/RetroRecomp) (CLI
+included); processed with [POV'Icon](https://github.com/ArthurReboulSalze/pov-icon)
+(CLI included). If you redistribute the icons in a generated project, keep the MIT
+notice (see `LICENSE`).
