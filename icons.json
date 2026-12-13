@@ -1,7 +1,7 @@
 {
   "name": "Retro Machines Icons",
   "version": 1,
-  "count": 38,
+  "count": 40,
   "machines": {
     "Adventure (ScummVM)": { "png": "png/ScummVM.png", "ico": "ico/ScummVM.ico" },
     "Amstrad CPC": { "png": "png/Amstrad-CPC.png", "ico": "ico/Amstrad-CPC.ico" },
@@ -29,10 +29,12 @@
     "Nintendo NES": { "png": "png/NES.png", "ico": "ico/NES.ico" },
     "PC Engine / TurboGrafx-16": { "png": "png/PC-Engine.png", "ico": "ico/PC-Engine.ico" },
     "PC Engine CD / TurboGrafx-CD": { "png": "png/PC-Engine-CD.png", "ico": "ico/PC-Engine-CD.ico" },
+    "Philips CD-i": { "png": "png/CD-i.png", "ico": "ico/CD-i.ico" },
     "SG-1000": { "png": "png/SG-1000.png", "ico": "ico/SG-1000.ico" },
     "Sega 32X": { "png": "png/32X.png", "ico": "ico/32X.ico" },
     "Sega Saturn": { "png": "png/Saturn.png", "ico": "ico/Saturn.ico" },
     "Sega System 16": { "png": "png/System-16.png", "ico": "ico/System-16.ico" },
+    "Sega System 18": { "png": "png/System-18.png", "ico": "ico/System-18.ico" },
     "Sega System 24": { "png": "png/System-24.png", "ico": "ico/System-24.ico" },
     "Sega System 32": { "png": "png/System-32.png", "ico": "ico/System-32.ico" },
     "Sega X Board": { "png": "png/X-Board.png", "ico": "ico/X-Board.ico" },

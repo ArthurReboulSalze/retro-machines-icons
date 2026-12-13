@@ -1,6 +1,6 @@
 # For AI agents
 
-Free icon set of 38 retro gaming machines — home consoles, handhelds, home computers
+Free icon set of 40 retro gaming machines — home consoles, handhelds, home computers
 and arcade boards — on transparent backgrounds, MIT licensed. Useful whenever you are
 building or documenting something around retro gaming: emulator front-ends, game
 launchers, machine pickers, file icons, docs.
